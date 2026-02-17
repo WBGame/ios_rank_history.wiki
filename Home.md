@@ -16,9 +16,16 @@
 
 ## Navigation
 
-- [Home](Home)
-- [Latest](Latest.md)
 - [Recent reports](#recent-reports)
+- [Top rankings](#top-10-snapshot)
+- [APPS](#apps)
+  - [CN apps](./CN-apps.md)
+  - [JP apps](./JP-apps.md)
+  - [US apps](./US-apps.md)
+- [GAMES](#games)
+  - [CN games](./CN-games.md)
+  - [JP games](./JP-games.md)
+  - [US games](./US-games.md)
 
 ## Recent Reports
 
@@ -46,6 +53,10 @@
 | 9 | 爱企查-全国企业信息查询平台 |
 | 10 | 拼多多商家版 |
 
+Top movers vs 2026-02-15:
+
+- No rank movement detected.
+
 #### CN · top-paid
 
 | Rank | App |
@@ -60,6 +71,10 @@
 | 8 | vMEyeCloud |
 | 9 | 蒙恬名片王Mobile |
 | 10 | 二维码工房Pro-二维码生成器二维码扫描扫码 |
+
+Top movers vs 2026-02-15:
+
+- No rank movement detected.
 
 #### JP · top-free
 
@@ -76,6 +91,10 @@
 | 9 | LINE WORKS - ビジネスチャット |
 | 10 | 転職エージェントならリクルートエージェント_転職サイトで転職 |
 
+Top movers vs 2026-02-15:
+
+- No rank movement detected.
+
 #### JP · top-paid
 
 | Rank | App |
@@ -90,6 +109,10 @@
 | 8 | イヤホン時のみアラーム |
 | 9 | Tap Forms Organizer 5 Database |
 | 10 | InstaLogo ロゴクリエーター ＆ メーカー |
+
+Top movers vs 2026-02-15:
+
+- No rank movement detected.
 
 #### US · top-free
 
@@ -106,6 +129,10 @@
 | 9 | Adobe Acrobat Reader: Sign PDF |
 | 10 | FedEx Mobile |
 
+Top movers vs 2026-02-15:
+
+- No rank movement detected.
+
 #### US · top-paid
 
 | Rank | App |
@@ -120,6 +147,10 @@
 | 8 | FileBrowser Professional |
 | 9 | Daughters of the King Daily De |
 | 10 | FAX from iPhone & iPad App |
+
+Top movers vs 2026-02-15:
+
+- No rank movement detected.
 
 ### GAMES
 
@@ -138,6 +169,10 @@
 | 9 | 我的世界：移动版 |
 | 10 | 金铲铲之战 |
 
+Top movers vs 2026-02-15:
+
+- No rank movement detected.
+
 #### CN · top-paid
 
 | Rank | App |
@@ -152,6 +187,10 @@
 | 8 | 王国保卫战5 |
 | 9 | 暖雪 |
 | 10 | 避难所：生存 |
+
+Top movers vs 2026-02-15:
+
+- No rank movement detected.
 
 #### JP · top-free
 
@@ -168,6 +207,10 @@
 | 9 | ゴシップハーバー：マージ & ストーリー |
 | 10 | 毛糸クラッシュ - パズル ドラゴンゲーム |
 
+Top movers vs 2026-02-15:
+
+- No rank movement detected.
+
 #### JP · top-paid
 
 | Rank | App |
@@ -182,6 +225,10 @@
 | 8 | 魔王城ものがたり |
 | 9 | スマスロ 東京リベンジャーズ |
 | 10 | ロックマンX DiVE オフライン |
+
+Top movers vs 2026-02-15:
+
+- No rank movement detected.
 
 #### US · top-free
 
@@ -198,6 +245,10 @@
 | 9 | NYT Crossplay: Play and Spell |
 | 10 | Last War:Survival |
 
+Top movers vs 2026-02-15:
+
+- No rank movement detected.
+
 #### US · top-paid
 
 | Rank | App |
@@ -212,4 +263,8 @@
 | 8 | MONOPOLY: The Board Game |
 | 9 | Red's First Flight |
 | 10 | Papa's Freezeria To Go! |
+
+Top movers vs 2026-02-15:
+
+- No rank movement detected.
 

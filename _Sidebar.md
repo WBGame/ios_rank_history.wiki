@@ -3,6 +3,14 @@
 - [Home](Home)
 - [Latest](Latest.md)
 
+### Country / Media
+- [CN apps](./CN-apps.md)
+- [CN games](./CN-games.md)
+- [JP apps](./JP-apps.md)
+- [JP games](./JP-games.md)
+- [US apps](./US-apps.md)
+- [US games](./US-games.md)
+
 ### Recent Reports
 - [Daily-2026-02-17.md](Daily-2026-02-17.md)
 - [Daily-2026-02-15.md](Daily-2026-02-15.md)
