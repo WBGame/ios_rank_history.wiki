@@ -41,6 +41,7 @@
 | 2026-02-27 | [Daily-2026-02-27.md](Daily-2026-02-27.md) |
 | 2026-02-26 | [Daily-2026-02-26.md](Daily-2026-02-26.md) |
 | 2026-02-25 | [Daily-2026-02-25.md](Daily-2026-02-25.md) |
+| 2026-02-24 | [Daily-2026-02-24.md](Daily-2026-02-24.md) |
 | 2026-02-17 | [Daily-2026-02-17.md](Daily-2026-02-17.md) |
 | 2026-02-15 | [Daily-2026-02-15.md](Daily-2026-02-15.md) |
 
@@ -58,45 +59,45 @@
 | 4 | 企业微信 |
 | 5 | 智联招聘-招聘找工作求职招人软件 |
 | 6 | 鱼泡直聘-找工作招聘求职招人软件 |
-| 7 | 飞书 - 字节跳动旗下 AI 工作平台 |
-| 8 | 前程无忧51Job-求职招聘找工作 |
+| 7 | 前程无忧51Job-求职招聘找工作 |
+| 8 | 飞书 - 字节跳动旗下 AI 工作平台 |
 | 9 | 猎聘-专业招聘App |
-| 10 | 拼多多商家版 |
+| 10 | 藏宝阁 |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| 临界｜OC二次元画师同伴都在这里 | 44 | - | new |
-| 五粮液防伪 | 68 | - | new |
-| 伯乐招标 | 75 | - | new |
-| Cisco Secure Client | 81 | - | new |
-| TwiNote - SNS style note | 86 | - | new |
+| 临界｜OC二次元画师同伴都在这里 | 37 | - | new |
+| 五粮液防伪 | 53 | - | new |
+| 伯乐招标 | 59 | - | new |
+| Cisco Secure Client | 66 | - | new |
+| 酷熊加速 - 独享静态IP动态代理与网络加速 | 70 | - | new |
 
 #### CN · top-paid
 
 | Rank | App |
 | --- | --- |
 | 1 | 海关税则速查 - 2026海关税则查询海关编码查询进出口关税 |
-| 2 | 证件复印 |
-| 3 | 口袋扫描仪Pro - 专业PDF编辑、文字识别 |
-| 4 | 跨境电商教程 |
-| 5 | 海关税则税率查询大全 |
-| 6 | PixPhoto-证件照,高清证件照制作 |
+| 2 | PixPhoto-证件照,高清证件照制作 |
+| 3 | 证件复印 |
+| 4 | FTP On The Go PRO |
+| 5 | 海关税则查询 |
+| 6 | Calcility - Minimal Calculator |
 | 7 | 中考英语必备1600词 |
-| 8 | 移动公证录音专业版-最好用的录音机及电话录音软件 |
-| 9 | Remotix VNC, RDP & NEAR |
-| 10 | FTP On The Go PRO |
+| 8 | FileBrowser Professional |
+| 9 | 高中语文必修下册人教部编版 |
+| 10 | 司有限 |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| 跨境电商教程 | 4 | - | new |
-| 海关税则税率查询大全 | 5 | - | new |
-| Remotix VNC, RDP & NEAR | 9 | - | new |
-| FTP On The Go PRO | 10 | - | new |
-| FileBrowser Professional | 17 | - | new |
+| FTP On The Go PRO | 4 | - | new |
+| FileBrowser Professional | 8 | - | new |
+| 高中语文必修下册人教部编版 | 9 | - | new |
+| 司有限 | 10 | - | new |
+| Macro365 - 全球经济数据与GDP追踪 | 22 | - | new |
 
 #### JP · top-free
 
@@ -104,24 +105,24 @@ Top movers vs 2026-03-06:
 | --- | --- |
 | 1 | 転職・バイトはIndeed（インディード） |
 | 2 | Zoom Workplace |
-| 3 | Microsoft Teams |
-| 4 | 求人ボックス｜バイト・転職・パート・派遣・在宅のお仕事を検索 |
-| 5 | Adobe Acrobat Reader：PDFの編集と変換 |
-| 6 | 電子認証 マイナサイン |
-| 7 | SmartHR（スマートエイチアール） |
-| 8 | e-NINSHO本人確認サービス |
-| 9 | 転職エージェントならリクルートエージェント_転職サイトで転職 |
-| 10 | LINE WORKS - ビジネスチャット |
+| 3 | 求人ボックス｜バイト・転職・パート・派遣・在宅のお仕事を検索 |
+| 4 | Adobe Acrobat Reader：PDFの編集と変換 |
+| 5 | Microsoft Teams |
+| 6 | SmartHR（スマートエイチアール） |
+| 7 | e-NINSHO本人確認サービス |
+| 8 | 転職エージェントならリクルートエージェント_転職サイトで転職 |
+| 9 | スキャナーアプリ – PDF＆ドキュメントをスキャン |
+| 10 | LINE公式アカウント |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| マイナンバーカード本人認証アプリSHIKI | 42 | - | new |
-| AIジョブサーチ-転職・バイト探しのAIアシスタント | 64 | - | new |
-| ID Card Holder | 69 | - | new |
-| パトアルアプリ | 86 | - | new |
-| e-NINSHO公的個人認証アプリ | 89 | - | new |
+| マイナンバーカード本人認証アプリSHIKI | 37 | - | new |
+| AIジョブサーチ-転職・バイト探しのAIアシスタント | 52 | - | new |
+| e-NINSHO公的個人認証アプリ | 72 | - | new |
+| Flexi PDF | 76 | - | new |
+| パトアルアプリ | 81 | - | new |
 
 #### JP · top-paid
 
@@ -130,23 +131,23 @@ Top movers vs 2026-03-06:
 | 1 | 請求書 見積書 かんたん作成の新定番 SmartForm |
 | 2 | Jump Desktop (RDP, VNC, Fluid) |
 | 3 | ターボスキャンプロ |
-| 4 | クレーン デリック運転士 2024年10月 |
-| 5 | 介護電卓 |
-| 6 | PCM録音 Pro |
-| 7 | iRecorder Pro プロ仕様のボイスレコーダー |
-| 8 | レシピ原価計算 |
-| 9 | MY宅配便PRO版（荷物配達追跡公式アプリ） |
-| 10 | Voice Recorder : レコードオーディオ |
+| 4 | Alon Dictaphone-音声レコーダー＆ボイスメモ |
+| 5 | CameraVision |
+| 6 | UAV 飛行日誌 (UAV Flight Log) |
+| 7 | Auto Refresh 5 |
+| 8 | FastEver 3 |
+| 9 | シフト表 - 勤務シフト表を自動で作成 |
+| 10 | 介護電卓 |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| クレーン デリック運転士 2024年10月 | 4 | - | new |
-| Bíblia King James 1611 | 12 | - | new |
-| PDF Printer Premium - Share your docs within seconds | 13 | - | new |
-| MBOX Viewer | 20 | - | new |
-| クリーニング師　資格　plus | 25 | - | new |
+| クリーニング師　資格　plus | 16 | - | new |
+| NX-V PRO | 17 | - | new |
+| Slideshow PDF | 22 | - | new |
+| Projectionist | 95 | - | new |
+| PDFメーカー - 編集文書、文書に署名、PDFに注釈を付ける、画像を追加、PDFに変換 | 96 | - | new |
 
 #### US · top-free
 
@@ -159,44 +160,44 @@ Top movers vs 2026-03-06:
 | 5 | ADP Mobile Solutions |
 | 6 | Okta Verify |
 | 7 | DoorDash - Dasher |
-| 8 | FedEx Mobile |
-| 9 | Adobe Acrobat Reader: Sign PDF |
-| 10 | Duo Mobile |
+| 8 | Adobe Acrobat Reader: Sign PDF |
+| 9 | Duo Mobile |
+| 10 | UKG Pro |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| VPN - Super VPN Buck | 26 | - | new |
-| VIP Access for iPhone | 61 | - | new |
-| PDFMaker : Scanner Converter | 73 | - | new |
-| Universal PDF | 84 | - | new |
-| Microsoft Defender: Security | 86 | - | new |
+| VPN - Super VPN Buck | 37 | - | new |
+| PDFMaker : Scanner Converter | 40 | - | new |
+| Cryptoguru: Trading Academy | 70 | - | new |
+| Club Car Wash | 76 | - | new |
+| Borrow Money – Fast Loans App | 78 | - | new |
 
 #### US · top-paid
 
 | Rank | App |
 | --- | --- |
 | 1 | HotSchedules |
-| 2 | ecMobile |
-| 3 | TurboScan™ Pro: PDF scanner |
+| 2 | TurboScan™ Pro: PDF scanner |
+| 3 | ecMobile |
 | 4 | Jump Desktop (RDP, VNC, Fluid) |
-| 5 | Superpowers by SYPartners |
-| 6 | Voice Recorder - Audio Record |
+| 5 | Voice Recorder - Audio Record |
+| 6 | Superpowers by SYPartners |
 | 7 | TapeACall Pro: Call Recorder |
 | 8 | ScanBizCards |
-| 9 | WinFab - Sheet Metal Ductulator |
-| 10 | Daughters of the King Daily De |
+| 9 | Gamma Calculator Pro |
+| 10 | WinFab - Sheet Metal Ductulator |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| KoolerIce | 14 | - | new |
-| ClearScanner Pro: PDF Scanning | 20 | - | new |
-| Construction Cost Estimator | 22 | - | new |
-| Mud Engineer | 27 | - | new |
-| Network Ping | 29 | - | new |
+| QuickVoice2Text Email (PRO Recorder) | 20 | - | new |
+| Awesome Voice Recorder PRO AVR | 24 | - | new |
+| ResDemand | 25 | - | new |
+| Construction Cost Estimator | 28 | - | new |
+| Candle Calculator: Cost,Weight | 31 | - | new |
 
 ### GAMES
 
@@ -206,8 +207,8 @@ Top movers vs 2026-03-06:
 | --- | --- |
 | 1 | 鹅鸭杀 |
 | 2 | 我的花园世界 |
-| 3 | 三角洲行动 |
-| 4 | 时尚百货城 |
+| 3 | 时尚百货城 |
+| 4 | 三角洲行动 |
 | 5 | 王者荣耀 |
 | 6 | 蛋仔派对 |
 | 7 | 和平精英 |
@@ -219,11 +220,11 @@ Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
+| 花与绯想 | 51 | - | new |
 | 猛鬼宿舍 | 60 | - | new |
-| 英雄大对决 | 65 | - | new |
-| 双人竞技场 - 双人单机游戏挑战 离线游戏 | 72 | - | new |
-| 三国：冰河时代 | 73 | - | new |
-| 钢琴块2 | 76 | - | new |
+| 英雄大对决 | 66 | - | new |
+| 双人竞技场 - 双人单机游戏挑战 离线游戏 | 67 | - | new |
+| Phigros | 72 | - | new |
 
 #### CN · top-paid
 
@@ -232,73 +233,73 @@ Top movers vs 2026-03-06:
 | 1 | 潜水员戴夫 |
 | 2 | 泰拉瑞亚 |
 | 3 | 人类跌落梦境 |
-| 4 | 鬼谷八荒 |
-| 5 | 喵斯快跑 |
-| 6 | 王国保卫战5 |
-| 7 | 重生细胞 |
-| 8 | 避难所：生存 |
-| 9 | 全面憨憨战争模拟器 |
-| 10 | 魔法工艺 |
+| 4 | 喵斯快跑 |
+| 5 | 鬼谷八荒 |
+| 6 | 重生细胞 |
+| 7 | 王国保卫战5 |
+| 8 | 暖雪 |
+| 9 | 避难所：生存 |
+| 10 | 全面憨憨战争模拟器 |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| 逃脱者：困境突围 | 47 | - | new |
-| 旋转音律 Rotaeno | 67 | - | new |
-| 露西她所期望的一切 | 75 | - | new |
-| 汉末霸业 | 81 | - | new |
-| 魔卡棋旅 | 82 | - | new |
+| 逃脱者：困境突围 | 43 | - | new |
+| 露西她所期望的一切 | 69 | - | new |
+| 旋转音律 Rotaeno | 74 | - | new |
+| 光明记忆：无限 | 78 | - | new |
+| 汉末霸业 | 79 | - | new |
 
 #### JP · top-free
 
 | Rank | App |
 | --- | --- |
-| 1 | 【推しの子】Puzzle Star |
-| 2 | レインボーシックス モバイル |
-| 3 | Order Crazy: 飲み物ソート ソーダ 色とりパズル |
-| 4 | HUNTER×HUNTER NEN×SURVIVOR |
-| 5 | Disney Solitaire ディズニー ソリティア |
-| 6 | ブロックブラスト (Block Blast) |
-| 7 | ハートピアスローライフ |
-| 8 | セルサバイバー - ディフェンスゲーム |
-| 9 | ソリティア - ワードゲーム |
-| 10 | Pixel Flow! |
+| 1 | HUNTER×HUNTER NEN×SURVIVOR |
+| 2 | Order Crazy: 飲み物ソート ソーダ 色とりパズル |
+| 3 | ブロックブラスト (Block Blast) |
+| 4 | Disney Solitaire ディズニー ソリティア |
+| 5 | ハートピアスローライフ |
+| 6 | セルサバイバー - ディフェンスゲーム |
+| 7 | ソリティア - ワードゲーム |
+| 8 | [777Real]SLOT魔法少女まどかマギカ2 |
+| 9 | コンビニ発展ものがたり |
+| 10 | Roblox (ロブロックス) |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| オレカバトル | 21 | - | new |
-| SMiniz | 29 | - | new |
-| パズル＆カオス | 38 | - | new |
-| Bubble Bus: Parking Jam Puzzle | 42 | - | new |
-| [777Real]スマスロ 北斗の拳 転生の章2 | 43 | - | new |
+| パズル＆カオス | 29 | - | new |
+| Bubble Bus: Parking Jam Puzzle | 30 | - | new |
+| Drop Escape : Block Puzzle | 35 | - | new |
+| [グリパチ]パチスロ かぐや様は告らせたい | 37 | - | new |
+| [777Real]スマスロ 北斗の拳 転生の章2 | 41 | - | new |
 
 #### JP · top-paid
 
 | Rank | App |
 | --- | --- |
 | 1 | Minecraft: クラフト、建築、サバイバル |
-| 2 | スマスロ 七つの魔剣が支配する |
-| 3 | スイカゲーム-Aladdin X |
-| 4 | 妖怪ウォッチ1 スマホ |
-| 5 | バックパック・バトル |
-| 6 | あたまおしりゲーム |
-| 7 | パチスロ かぐや様は告らせたい |
-| 8 | パラノマサイト FILE38 伊勢人魚物語 |
-| 9 | どうぶつの森 ポケットキャンプ コンプリート |
-| 10 | CloverPit |
+| 2 | スイカゲーム-Aladdin X |
+| 3 | 妖怪ウォッチ1 スマホ |
+| 4 | バックパック・バトル |
+| 5 | パラノマサイト FILE38 伊勢人魚物語 |
+| 6 | パチスロ かぐや様は告らせたい |
+| 7 | どうぶつの森 ポケットキャンプ コンプリート |
+| 8 | CloverPit |
+| 9 | 不思議のダンジョン 風来のシレン6plus |
+| 10 | ドラゴンクエストV 天空の花嫁 |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| RPG アスディバインカムラ | 45 | - | new |
-| Live Hard, Die Hard | 46 | - | new |
-| パラノマサイト FILE23 本所七不思議 | 49 | - | new |
-| 7 Days to End with You | 55 | - | new |
-| 1/8192 | 56 | - | new |
+| 1/8192 | 35 | - | new |
+| RPG アスディバインカムラ | 38 | - | new |
+| パラノマサイト FILE23 本所七不思議 | 39 | - | new |
+| Live Hard, Die Hard | 43 | - | new |
+| MagicalCharming! 製品版 | 45 | - | new |
 
 #### US · top-free
 
@@ -310,20 +311,20 @@ Top movers vs 2026-03-06:
 | 4 | Vita Mahjong |
 | 5 | Magic Sort! |
 | 6 | Solitaire Associations Journey |
-| 7 | Arrows – Puzzle Escape |
-| 8 | Roblox |
-| 9 | Kingshot |
-| 10 | NYT Crossplay: Play and Spell |
+| 7 | Roblox |
+| 8 | Arrows – Puzzle Escape |
+| 9 | Township |
+| 10 | Kingshot |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| Hexa Away | 48 | - | new |
-| Dice Dreams™ | 59 | - | new |
-| Solitaire Cash | 67 | - | new |
-| OneState RP: Role Play Online | 71 | - | new |
-| Epic Plane Evolution | 83 | - | new |
+| Hexa Away | 38 | - | new |
+| Dice Dreams™ | 65 | - | new |
+| Solitaire Cash | 66 | - | new |
+| Epic Plane Evolution | 69 | - | new |
+| Wavelength | 71 | - | new |
 
 #### US · top-paid
 
@@ -336,17 +337,17 @@ Top movers vs 2026-03-06:
 | 5 | Bloons TD 6 |
 | 6 | Balatro |
 | 7 | Stardew Valley |
-| 8 | Red's First Flight |
-| 9 | CloverPit |
-| 10 | Papa's Freezeria To Go! |
+| 8 | Papa's Freezeria To Go! |
+| 9 | Goblin Sushi |
+| 10 | Red's First Flight |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| Goblin Sushi | 12 | - | new |
-| Dealer's Life Legend | 34 | - | new |
-| Adventure To Fate: Dungeons | 47 | - | new |
-| Unpacking | 55 | - | new |
-| Keep Talking & Nobody Explodes | 69 | - | new |
+| Goblin Sushi | 9 | - | new |
+| Adventure To Fate: Dungeons | 31 | - | new |
+| Dealer's Life Legend | 37 | - | new |
+| Unpacking | 61 | - | new |
+| Matchmaker Makeover | 66 | - | new |
 

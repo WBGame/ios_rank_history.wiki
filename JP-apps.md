@@ -9,24 +9,24 @@
 | --- | --- |
 | 1 | 転職・バイトはIndeed（インディード） |
 | 2 | Zoom Workplace |
-| 3 | Microsoft Teams |
-| 4 | 求人ボックス｜バイト・転職・パート・派遣・在宅のお仕事を検索 |
-| 5 | Adobe Acrobat Reader：PDFの編集と変換 |
-| 6 | 電子認証 マイナサイン |
-| 7 | SmartHR（スマートエイチアール） |
-| 8 | e-NINSHO本人確認サービス |
-| 9 | 転職エージェントならリクルートエージェント_転職サイトで転職 |
-| 10 | LINE WORKS - ビジネスチャット |
+| 3 | 求人ボックス｜バイト・転職・パート・派遣・在宅のお仕事を検索 |
+| 4 | Adobe Acrobat Reader：PDFの編集と変換 |
+| 5 | Microsoft Teams |
+| 6 | SmartHR（スマートエイチアール） |
+| 7 | e-NINSHO本人確認サービス |
+| 8 | 転職エージェントならリクルートエージェント_転職サイトで転職 |
+| 9 | スキャナーアプリ – PDF＆ドキュメントをスキャン |
+| 10 | LINE公式アカウント |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| マイナンバーカード本人認証アプリSHIKI | 42 | - | new |
-| AIジョブサーチ-転職・バイト探しのAIアシスタント | 64 | - | new |
-| ID Card Holder | 69 | - | new |
-| パトアルアプリ | 86 | - | new |
-| e-NINSHO公的個人認証アプリ | 89 | - | new |
+| マイナンバーカード本人認証アプリSHIKI | 37 | - | new |
+| AIジョブサーチ-転職・バイト探しのAIアシスタント | 52 | - | new |
+| e-NINSHO公的個人認証アプリ | 72 | - | new |
+| Flexi PDF | 76 | - | new |
+| パトアルアプリ | 81 | - | new |
 
 ## top-paid
 
@@ -35,21 +35,21 @@ Top movers vs 2026-03-06:
 | 1 | 請求書 見積書 かんたん作成の新定番 SmartForm |
 | 2 | Jump Desktop (RDP, VNC, Fluid) |
 | 3 | ターボスキャンプロ |
-| 4 | クレーン デリック運転士 2024年10月 |
-| 5 | 介護電卓 |
-| 6 | PCM録音 Pro |
-| 7 | iRecorder Pro プロ仕様のボイスレコーダー |
-| 8 | レシピ原価計算 |
-| 9 | MY宅配便PRO版（荷物配達追跡公式アプリ） |
-| 10 | Voice Recorder : レコードオーディオ |
+| 4 | Alon Dictaphone-音声レコーダー＆ボイスメモ |
+| 5 | CameraVision |
+| 6 | UAV 飛行日誌 (UAV Flight Log) |
+| 7 | Auto Refresh 5 |
+| 8 | FastEver 3 |
+| 9 | シフト表 - 勤務シフト表を自動で作成 |
+| 10 | 介護電卓 |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| クレーン デリック運転士 2024年10月 | 4 | - | new |
-| Bíblia King James 1611 | 12 | - | new |
-| PDF Printer Premium - Share your docs within seconds | 13 | - | new |
-| MBOX Viewer | 20 | - | new |
-| クリーニング師　資格　plus | 25 | - | new |
+| クリーニング師　資格　plus | 16 | - | new |
+| NX-V PRO | 17 | - | new |
+| Slideshow PDF | 22 | - | new |
+| Projectionist | 95 | - | new |
+| PDFメーカー - 編集文書、文書に署名、PDFに注釈を付ける、画像を追加、PDFに変換 | 96 | - | new |
 

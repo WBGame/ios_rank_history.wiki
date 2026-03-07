@@ -13,43 +13,43 @@
 | 4 | 企业微信 |
 | 5 | 智联招聘-招聘找工作求职招人软件 |
 | 6 | 鱼泡直聘-找工作招聘求职招人软件 |
-| 7 | 飞书 - 字节跳动旗下 AI 工作平台 |
-| 8 | 前程无忧51Job-求职招聘找工作 |
+| 7 | 前程无忧51Job-求职招聘找工作 |
+| 8 | 飞书 - 字节跳动旗下 AI 工作平台 |
 | 9 | 猎聘-专业招聘App |
-| 10 | 拼多多商家版 |
+| 10 | 藏宝阁 |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| 临界｜OC二次元画师同伴都在这里 | 44 | - | new |
-| 五粮液防伪 | 68 | - | new |
-| 伯乐招标 | 75 | - | new |
-| Cisco Secure Client | 81 | - | new |
-| TwiNote - SNS style note | 86 | - | new |
+| 临界｜OC二次元画师同伴都在这里 | 37 | - | new |
+| 五粮液防伪 | 53 | - | new |
+| 伯乐招标 | 59 | - | new |
+| Cisco Secure Client | 66 | - | new |
+| 酷熊加速 - 独享静态IP动态代理与网络加速 | 70 | - | new |
 
 ## top-paid
 
 | Rank | App |
 | --- | --- |
 | 1 | 海关税则速查 - 2026海关税则查询海关编码查询进出口关税 |
-| 2 | 证件复印 |
-| 3 | 口袋扫描仪Pro - 专业PDF编辑、文字识别 |
-| 4 | 跨境电商教程 |
-| 5 | 海关税则税率查询大全 |
-| 6 | PixPhoto-证件照,高清证件照制作 |
+| 2 | PixPhoto-证件照,高清证件照制作 |
+| 3 | 证件复印 |
+| 4 | FTP On The Go PRO |
+| 5 | 海关税则查询 |
+| 6 | Calcility - Minimal Calculator |
 | 7 | 中考英语必备1600词 |
-| 8 | 移动公证录音专业版-最好用的录音机及电话录音软件 |
-| 9 | Remotix VNC, RDP & NEAR |
-| 10 | FTP On The Go PRO |
+| 8 | FileBrowser Professional |
+| 9 | 高中语文必修下册人教部编版 |
+| 10 | 司有限 |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| 跨境电商教程 | 4 | - | new |
-| 海关税则税率查询大全 | 5 | - | new |
-| Remotix VNC, RDP & NEAR | 9 | - | new |
-| FTP On The Go PRO | 10 | - | new |
-| FileBrowser Professional | 17 | - | new |
+| FTP On The Go PRO | 4 | - | new |
+| FileBrowser Professional | 8 | - | new |
+| 高中语文必修下册人教部编版 | 9 | - | new |
+| 司有限 | 10 | - | new |
+| Macro365 - 全球经济数据与GDP追踪 | 22 | - | new |
 

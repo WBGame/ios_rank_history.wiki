@@ -14,42 +14,42 @@
 | 5 | ADP Mobile Solutions |
 | 6 | Okta Verify |
 | 7 | DoorDash - Dasher |
-| 8 | FedEx Mobile |
-| 9 | Adobe Acrobat Reader: Sign PDF |
-| 10 | Duo Mobile |
+| 8 | Adobe Acrobat Reader: Sign PDF |
+| 9 | Duo Mobile |
+| 10 | UKG Pro |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| VPN - Super VPN Buck | 26 | - | new |
-| VIP Access for iPhone | 61 | - | new |
-| PDFMaker : Scanner Converter | 73 | - | new |
-| Universal PDF | 84 | - | new |
-| Microsoft Defender: Security | 86 | - | new |
+| VPN - Super VPN Buck | 37 | - | new |
+| PDFMaker : Scanner Converter | 40 | - | new |
+| Cryptoguru: Trading Academy | 70 | - | new |
+| Club Car Wash | 76 | - | new |
+| Borrow Money – Fast Loans App | 78 | - | new |
 
 ## top-paid
 
 | Rank | App |
 | --- | --- |
 | 1 | HotSchedules |
-| 2 | ecMobile |
-| 3 | TurboScan™ Pro: PDF scanner |
+| 2 | TurboScan™ Pro: PDF scanner |
+| 3 | ecMobile |
 | 4 | Jump Desktop (RDP, VNC, Fluid) |
-| 5 | Superpowers by SYPartners |
-| 6 | Voice Recorder - Audio Record |
+| 5 | Voice Recorder - Audio Record |
+| 6 | Superpowers by SYPartners |
 | 7 | TapeACall Pro: Call Recorder |
 | 8 | ScanBizCards |
-| 9 | WinFab - Sheet Metal Ductulator |
-| 10 | Daughters of the King Daily De |
+| 9 | Gamma Calculator Pro |
+| 10 | WinFab - Sheet Metal Ductulator |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| KoolerIce | 14 | - | new |
-| ClearScanner Pro: PDF Scanning | 20 | - | new |
-| Construction Cost Estimator | 22 | - | new |
-| Mud Engineer | 27 | - | new |
-| Network Ping | 29 | - | new |
+| QuickVoice2Text Email (PRO Recorder) | 20 | - | new |
+| Awesome Voice Recorder PRO AVR | 24 | - | new |
+| ResDemand | 25 | - | new |
+| Construction Cost Estimator | 28 | - | new |
+| Candle Calculator: Cost,Weight | 31 | - | new |
 
