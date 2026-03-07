@@ -7,26 +7,26 @@
 
 | Rank | App |
 | --- | --- |
-| 1 | Disney Solitaire |
-| 2 | Vita Mahjong |
+| 1 | Vita Mahjong |
+| 2 | Disney Solitaire |
 | 3 | Block Blast！ |
-| 4 | Arrows – Puzzle Escape |
-| 5 | Solitaire Associations Journey |
-| 6 | Magic Sort! |
-| 7 | Roblox |
-| 8 | Arrowscapes™ - Arrows Puzzle |
+| 4 | Magic Sort! |
+| 5 | Arrows – Puzzle Escape |
+| 6 | Solitaire Associations Journey |
+| 7 | Arrowscapes™ - Arrows Puzzle |
+| 8 | Roblox |
 | 9 | NYT Crossplay: Play and Spell |
-| 10 | Kingshot |
+| 10 | Last War:Survival |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| Brilliant Sort: Diamond Puzzle | 24 | - | new |
-| Hexa Away | 42 | - | new |
-| Solitaire Cash | 47 | - | new |
-| Delta Force | 48 | - | new |
-| Epic Plane Evolution | 49 | - | new |
+| Brilliant Sort: Diamond Puzzle | 20 | - | new |
+| Hexa Away | 33 | - | new |
+| Delta Force | 42 | - | new |
+| Epic Plane Evolution | 51 | - | new |
+| Word Oasis: Calm Puzzle Game | 56 | - | new |
 
 ## top-paid
 
@@ -40,16 +40,16 @@ Top movers vs 2026-03-06:
 | 6 | Bloons TD 6 |
 | 7 | Stardew Valley |
 | 8 | Red's First Flight |
-| 9 | Papa's Freezeria To Go! |
-| 10 | CloverPit |
+| 9 | MONOPOLY: The Board Game |
+| 10 | Papa's Freezeria To Go! |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| Matchmaker Makeover | 36 | - | new |
-| Kitty Powers' Matchmaker | 52 | - | new |
-| Goblin Sushi | 65 | - | new |
-| MuseDash | 67 | - | new |
-| Street Fighter IV CE | 69 | - | new |
+| Matchmaker Makeover | 34 | - | new |
+| Kitty Powers' Matchmaker | 57 | - | new |
+| Dealer's Life Legend | 64 | - | new |
+| Root Board Game | 66 | - | new |
+| Farming Simulator 23 Mobile | 67 | - | new |
 
