@@ -15,18 +15,18 @@
 | 6 | DoorDash - Dasher |
 | 7 | Okta Verify |
 | 8 | FedEx Mobile |
-| 9 | Adobe Acrobat Reader: Sign PDF |
-| 10 | UKG Pro |
+| 9 | UKG Pro |
+| 10 | Adobe Acrobat Reader: Sign PDF |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| Universal PDF | 56 | - | new |
-| Borrow Money – Fast Loans App | 63 | - | new |
-| VPN - Super VPN Buck | 67 | - | new |
-| PDFMaker : Scanner Converter | 68 | - | new |
-| Cryptoguru: Trading Academy | 76 | - | new |
+| IBS 2026 | 52 | - | new |
+| Borrow Money – Fast Loans App | 57 | - | new |
+| VPN - Super VPN Buck | 61 | - | new |
+| Universal PDF | 63 | - | new |
+| Cryptoguru: Trading Academy | 73 | - | new |
 
 ## top-paid
 
@@ -38,18 +38,18 @@ Top movers vs 2026-03-06:
 | 4 | Jump Desktop (RDP, VNC, Fluid) |
 | 5 | Voice Recorder - Audio Record |
 | 6 | Superpowers by SYPartners |
-| 7 | ScanBizCards |
-| 8 | TapeACall Pro: Call Recorder |
-| 9 | Cold Call X |
-| 10 | WinFab - Sheet Metal Ductulator |
+| 7 | Cold Call X |
+| 8 | ScanBizCards |
+| 9 | FAX from iPhone & iPad App |
+| 10 | Daughters of the King Daily De |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| Fast Scanner - PDF Doc Scan | 15 | - | new |
-| Asphalt Calculator-Advanced | 17 | - | new |
-| Rebar Grid Calculator | 24 | - | new |
-| Awesome Voice Recorder PRO AVR | 26 | - | new |
-| Sync Folders Pro | 30 | - | new |
+| 海关税则速查 - 2026海关税则查询海关编码查询进出口关税 | 15 | - | new |
+| Awesome Voice Recorder PRO AVR | 20 | - | new |
+| Client Directory | 27 | - | new |
+| FlipU: Home Flip Estimator | 28 | - | new |
+| Shop It Timer Notes | 33 | - | new |
 

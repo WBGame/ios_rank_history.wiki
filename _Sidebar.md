@@ -28,5 +28,6 @@
 - [Daily-2026-02-21.md](Daily-2026-02-21.md)
 - [Daily-2026-02-20.md](Daily-2026-02-20.md)
 - [Daily-2026-02-19.md](Daily-2026-02-19.md)
+- [Daily-2026-02-18.md](Daily-2026-02-18.md)
 - [Daily-2026-02-17.md](Daily-2026-02-17.md)
 - [Daily-2026-02-15.md](Daily-2026-02-15.md)
