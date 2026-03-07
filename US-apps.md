@@ -8,25 +8,25 @@
 | Rank | App |
 | --- | --- |
 | 1 | Indeed Job Search |
-| 2 | DoorDash - Dasher |
-| 3 | LinkedIn: Network & Job Finder |
-| 4 | Zoom Workplace |
-| 5 | Uber - Driver: Drive & Deliver |
-| 6 | Microsoft Teams |
-| 7 | ADP Mobile Solutions |
-| 8 | WhatsApp Business |
-| 9 | Adobe Acrobat Reader: Sign PDF |
-| 10 | Spark Driver |
+| 2 | LinkedIn: Network & Job Finder |
+| 3 | Microsoft Teams |
+| 4 | DoorDash - Dasher |
+| 5 | ADP Mobile Solutions |
+| 6 | Zoom Workplace |
+| 7 | Adobe Acrobat Reader: Sign PDF |
+| 8 | FedEx Mobile |
+| 9 | Uber - Driver: Drive & Deliver |
+| 10 | WhatsApp Business |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| VPN - Super VPN Buck | 17 | - | new |
-| PDFMaker : Scanner Converter | 26 | - | new |
-| Planning Center Services | 39 | - | new |
-| Cryptoguru: Trading Academy | 49 | - | new |
-| Borrow Money – Fast Loans App | 52 | - | new |
+| VPN - Super VPN Buck | 22 | - | new |
+| PDFMaker : Scanner Converter | 28 | - | new |
+| Borrow Money – Fast Loans App | 54 | - | new |
+| Club Car Wash | 56 | - | new |
+| ParkNYC Powered by Flowbird | 57 | - | new |
 
 ## top-paid
 
@@ -34,22 +34,22 @@ Top movers vs 2026-03-06:
 | --- | --- |
 | 1 | HotSchedules |
 | 2 | Jump Desktop (RDP, VNC, Fluid) |
-| 3 | TurboScan™ Pro: PDF scanner |
-| 4 | ecMobile |
+| 3 | ecMobile |
+| 4 | TurboScan™ Pro: PDF scanner |
 | 5 | Voice Recorder - Audio Record |
-| 6 | TapeACall Pro: Call Recorder |
-| 7 | Superpowers by SYPartners |
-| 8 | ScanBizCards |
-| 9 | JotNot Scanner App Pro |
-| 10 | CameraVision |
+| 6 | Superpowers by SYPartners |
+| 7 | ScanBizCards |
+| 8 | TapeACall Pro: Call Recorder |
+| 9 | FileBrowser Professional |
+| 10 | JotNot Scanner App Pro |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| Audio Memos | 17 | - | new |
-| Awesome Voice Recorder PRO AVR | 22 | - | new |
-| Sync Folders Pro | 27 | - | new |
-| Network Ping | 28 | - | new |
-| Nova Fax: Send fax from iPhone | 29 | - | new |
+| Tier1Models | 15 | - | new |
+| Simplefax - fax app | 20 | - | new |
+| Audio Memos | 21 | - | new |
+| Mud Engineer | 24 | - | new |
+| Metes and Bounds Basic | 25 | - | new |
 
