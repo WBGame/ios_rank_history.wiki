@@ -7,18 +7,18 @@
 
 | Rank | App |
 | --- | --- |
-| 1 | Vita Mahjong |
-| 2 | Disney Solitaire |
-| 3 | Block Blast！ |
-| 4 | Magic Sort! |
-| 5 | Arrows – Puzzle Escape |
-| 6 | Solitaire Associations Journey |
-| 7 | Arrowscapes™ - Arrows Puzzle |
-| 8 | Roblox |
-| 9 | NYT Crossplay: Play and Spell |
-| 10 | Last War:Survival |
+| 1 | Block Blast！ |
+| 2 | Solitaire Associations Journey |
+| 3 | Disney Solitaire |
+| 4 | Vita Mahjong |
+| 5 | Magic Sort! |
+| 6 | Roblox |
+| 7 | Pixel Flow! |
+| 8 | Brawl Stars |
+| 9 | Netflix Game Controller |
+| 10 | Rainbow Six Mobile |
 
-Top movers vs 2026-02-15:
+Top movers vs 2026-02-17:
 
 - No rank movement detected.
 
@@ -26,18 +26,18 @@ Top movers vs 2026-02-15:
 
 | Rank | App |
 | --- | --- |
-| 1 | Minecraft: Dream it, Build it! |
-| 2 | Geometry Dash |
-| 3 | Heads Up! |
-| 4 | Plague Inc. |
-| 5 | Balatro |
-| 6 | Bloons TD 6 |
+| 1 | Geometry Dash |
+| 2 | Minecraft: Dream it, Build it! |
+| 3 | Plague Inc. |
+| 4 | Heads Up! |
+| 5 | Bloons TD 6 |
+| 6 | Balatro |
 | 7 | Stardew Valley |
-| 8 | MONOPOLY: The Board Game |
-| 9 | Red's First Flight |
+| 8 | Red's First Flight |
+| 9 | Slay the Spire |
 | 10 | Papa's Freezeria To Go! |
 
-Top movers vs 2026-02-15:
+Top movers vs 2026-02-17:
 
 - No rank movement detected.
 

@@ -12,5 +12,6 @@
 - [US games](./US-games.md)
 
 ### Recent Reports
+- [Daily-2026-03-07.md](Daily-2026-03-07.md)
 - [Daily-2026-02-17.md](Daily-2026-02-17.md)
 - [Daily-2026-02-15.md](Daily-2026-02-15.md)
