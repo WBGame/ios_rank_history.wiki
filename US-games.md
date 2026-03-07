@@ -8,25 +8,25 @@
 | Rank | App |
 | --- | --- |
 | 1 | Rainbow Six Mobile |
-| 2 | Block Blast！ |
-| 3 | Subway Surfers City |
-| 4 | Solitaire Associations Journey |
-| 5 | Disney Solitaire |
-| 6 | Roblox |
-| 7 | Vita Mahjong |
-| 8 | Magic Sort! |
-| 9 | Game is Hard |
-| 10 | Brawl Stars |
+| 2 | Subway Surfers City |
+| 3 | Disney Solitaire |
+| 4 | Block Blast！ |
+| 5 | Solitaire Associations Journey |
+| 6 | Vita Mahjong |
+| 7 | Magic Sort! |
+| 8 | Roblox |
+| 9 | Brawl Stars |
+| 10 | Kingshot |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| Wavelength | 64 | - | new |
-| 2 Player Games : Offline Games | 67 | - | new |
-| Epic Plane Evolution | 68 | - | new |
-| Ball Guys : Stumble & Fall | 76 | - | new |
-| Solitaire Cash | 90 | - | new |
+| Solitaire Cash | 75 | - | new |
+| Bubble Bus: Parking Jam Puzzle | 77 | - | new |
+| Animals & Coins Adventure Game | 84 | - | new |
+| Wavelength | 89 | - | new |
+| Hexa Sort | 91 | - | new |
 
 ## top-paid
 
@@ -34,22 +34,22 @@ Top movers vs 2026-03-06:
 | --- | --- |
 | 1 | Geometry Dash |
 | 2 | Minecraft: Dream it, Build it! |
-| 3 | Heads Up! |
-| 4 | Plague Inc. |
-| 5 | Bloons TD 6 |
-| 6 | Stardew Valley |
+| 3 | Plague Inc. |
+| 4 | Heads Up! |
+| 5 | Red's First Flight |
+| 6 | Bloons TD 6 |
 | 7 | Balatro |
-| 8 | Poppy Playtime Chapter 4 |
-| 9 | Red's First Flight |
-| 10 | Poppy Playtime Chapter 1 |
+| 8 | Stardew Valley |
+| 9 | Poppy Playtime Chapter 4 |
+| 10 | Papa's Freezeria To Go! |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| Dealer's Life Legend | 48 | - | new |
+| Dealer's Life Legend | 38 | - | new |
+| Goblin Sushi | 46 | - | new |
 | Dirt Trackin 3 | 58 | - | new |
-| Reigns | 61 | - | new |
-| Farming Simulator 23 Mobile | 81 | - | new |
-| Goblin Sushi | 83 | - | new |
+| Reigns | 60 | - | new |
+| Skyship Quest Story | 68 | - | new |
 
