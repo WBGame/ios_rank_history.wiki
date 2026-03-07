@@ -22,11 +22,11 @@ Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| PDFMaker : Scanner Converter | 42 | - | new |
-| Universal PDF | 53 | - | new |
-| Cryptoguru: Trading Academy | 71 | - | new |
-| Borrow Money – Fast Loans App | 72 | - | new |
-| VPN - Super VPN Buck | 78 | - | new |
+| Universal PDF | 56 | - | new |
+| Borrow Money – Fast Loans App | 63 | - | new |
+| VPN - Super VPN Buck | 67 | - | new |
+| PDFMaker : Scanner Converter | 68 | - | new |
+| Cryptoguru: Trading Academy | 76 | - | new |
 
 ## top-paid
 
@@ -34,22 +34,22 @@ Top movers vs 2026-03-06:
 | --- | --- |
 | 1 | HotSchedules |
 | 2 | ecMobile |
-| 3 | Jump Desktop (RDP, VNC, Fluid) |
-| 4 | TurboScan™ Pro: PDF scanner |
+| 3 | TurboScan™ Pro: PDF scanner |
+| 4 | Jump Desktop (RDP, VNC, Fluid) |
 | 5 | Voice Recorder - Audio Record |
-| 6 | ScanBizCards |
-| 7 | TapeACall Pro: Call Recorder |
-| 8 | Superpowers by SYPartners |
-| 9 | Daughters of the King Daily De |
+| 6 | Superpowers by SYPartners |
+| 7 | ScanBizCards |
+| 8 | TapeACall Pro: Call Recorder |
+| 9 | Cold Call X |
 | 10 | WinFab - Sheet Metal Ductulator |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| Mud Engineer | 20 | - | new |
-| Oilcalcs | 22 | - | new |
+| Fast Scanner - PDF Doc Scan | 15 | - | new |
+| Asphalt Calculator-Advanced | 17 | - | new |
 | Rebar Grid Calculator | 24 | - | new |
-| Simplefax - fax app | 26 | - | new |
-| Metes and Bounds Basic | 32 | - | new |
+| Awesome Voice Recorder PRO AVR | 26 | - | new |
+| Sync Folders Pro | 30 | - | new |
 
