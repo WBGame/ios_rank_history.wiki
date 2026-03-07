@@ -7,18 +7,18 @@
 
 | Rank | App |
 | --- | --- |
-| 1 | Block Blast！ |
-| 2 | Solitaire Associations Journey |
+| 1 | Solitaire Associations Journey |
+| 2 | Block Blast！ |
 | 3 | Disney Solitaire |
 | 4 | Vita Mahjong |
 | 5 | Magic Sort! |
-| 6 | Roblox |
-| 7 | Pixel Flow! |
-| 8 | Brawl Stars |
-| 9 | Netflix Game Controller |
-| 10 | Rainbow Six Mobile |
+| 6 | Pixel Flow! |
+| 7 | Rainbow Six Mobile |
+| 8 | Netflix Game Controller |
+| 9 | Roblox |
+| 10 | Subway Surfers City |
 
-Top movers vs 2026-02-17:
+Top movers vs 2026-03-06:
 
 - No rank movement detected.
 
@@ -34,10 +34,10 @@ Top movers vs 2026-02-17:
 | 6 | Balatro |
 | 7 | Stardew Valley |
 | 8 | Red's First Flight |
-| 9 | Slay the Spire |
-| 10 | Papa's Freezeria To Go! |
+| 9 | Papa's Freezeria To Go! |
+| 10 | CloverPit |
 
-Top movers vs 2026-02-17:
+Top movers vs 2026-03-06:
 
 - No rank movement detected.
 

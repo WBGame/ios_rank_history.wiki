@@ -7,26 +7,20 @@
 
 | Rank | App |
 | --- | --- |
-| 1 | Zoom Workplace |
-| 2 | 転職・バイトはIndeed（インディード） |
-| 3 | Microsoft Teams |
-| 4 | Adobe Acrobat Reader：PDFの編集と変換 |
-| 5 | SmartHR（スマートエイチアール） |
-| 6 | 求人ボックス｜バイト・転職・パート・派遣・在宅のお仕事を検索 |
+| 1 | 転職・バイトはIndeed（インディード） |
+| 2 | Microsoft Teams |
+| 3 | Zoom Workplace |
+| 4 | 求人ボックス｜バイト・転職・パート・派遣・在宅のお仕事を検索 |
+| 5 | Adobe Acrobat Reader：PDFの編集と変換 |
+| 6 | SmartHR（スマートエイチアール） |
 | 7 | LINE WORKS - ビジネスチャット |
 | 8 | e-NINSHO本人確認サービス |
-| 9 | 転職エージェントならリクルートエージェント_転職サイトで転職 |
-| 10 | スキャナーアプリ – PDF＆ドキュメントをスキャン |
+| 9 | スキャナーアプリ – PDF＆ドキュメントをスキャン |
+| 10 | 転職エージェントならリクルートエージェント_転職サイトで転職 |
 
-Top movers vs 2026-02-17:
+Top movers vs 2026-03-06:
 
-| App | Current | Previous | Delta |
-| --- | --- | --- | --- |
-| FOODEX JAPAN | 36 | - | new |
-| ハローワーク求人センター | 43 | - | new |
-| AxolSelfie | 64 | - | new |
-| Biz安否確認／一斉通報 | 73 | - | new |
-| Lark - Work, Together | 80 | - | new |
+- No rank movement detected.
 
 ## top-paid
 
@@ -37,13 +31,13 @@ Top movers vs 2026-02-17:
 | 3 | ターボスキャンプロ |
 | 4 | イヤホン時のみアラーム |
 | 5 | Alon Dictaphone-音声レコーダー＆ボイスメモ |
-| 6 | UAV 飛行日誌 (UAV Flight Log) |
-| 7 | パソコンスキル_ショートカットキー、関数 |
-| 8 | 損益分岐点B |
-| 9 | VesselFinder Pro |
-| 10 | ナノ倉庫 - 在庫及び販売の管理 |
+| 6 | nPOP |
+| 7 | SA 連絡先 |
+| 8 | おとノート PRO : AI録音アプリ 会議録・講義録音 |
+| 9 | 切削回転送り２ |
+| 10 | 来場者数計 |
 
-Top movers vs 2026-02-17:
+Top movers vs 2026-03-06:
 
 - No rank movement detected.
 

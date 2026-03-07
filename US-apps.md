@@ -9,24 +9,18 @@
 | --- | --- |
 | 1 | Microsoft Teams |
 | 2 | Indeed Job Search |
-| 3 | ADP Mobile Solutions |
+| 3 | Zoom Workplace |
 | 4 | LinkedIn: Community & Network |
-| 5 | Zoom Workplace |
+| 5 | ADP Mobile Solutions |
 | 6 | FedEx Mobile |
 | 7 | DoorDash - Dasher |
 | 8 | Adobe Acrobat Reader: Sign PDF |
-| 9 | UKG Pro |
+| 9 | Okta Verify |
 | 10 | Workday |
 
-Top movers vs 2026-02-17:
+Top movers vs 2026-03-06:
 
-| App | Current | Previous | Delta |
-| --- | --- | --- | --- |
-| Informed Delivery® Mobile | 37 | - | new |
-| Whova - Event & Conference App | 51 | - | new |
-| Noise - Make Money Posting | 82 | - | new |
-| Procore | 83 | - | new |
-| FaxFree: Send Fax From iPhone | 86 | - | new |
+- No rank movement detected.
 
 ## top-paid
 
@@ -34,16 +28,16 @@ Top movers vs 2026-02-17:
 | --- | --- |
 | 1 | HotSchedules |
 | 2 | ecMobile |
-| 3 | TurboScan™ Pro: PDF scanner |
-| 4 | Jump Desktop (RDP, VNC, Fluid) |
+| 3 | Jump Desktop (RDP, VNC, Fluid) |
+| 4 | TurboScan™ Pro: PDF scanner |
 | 5 | Voice Recorder - Audio Record |
-| 6 | TapeACall Pro: Call Recorder |
-| 7 | ScanBizCards |
-| 8 | Superpowers by SYPartners |
-| 9 | WinFab - Sheet Metal Ductulator |
-| 10 | Daughters of the King Daily De |
+| 6 | Superpowers by SYPartners |
+| 7 | TapeACall Pro: Call Recorder |
+| 8 | WinFab - Sheet Metal Ductulator |
+| 9 | ScanBizCards |
+| 10 | JotNot Scanner App Pro |
 
-Top movers vs 2026-02-17:
+Top movers vs 2026-03-06:
 
 - No rank movement detected.
 
