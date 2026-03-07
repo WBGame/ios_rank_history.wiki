@@ -36,6 +36,7 @@
 | 2026-03-04 | [Daily-2026-03-04.md](Daily-2026-03-04.md) |
 | 2026-03-03 | [Daily-2026-03-03.md](Daily-2026-03-03.md) |
 | 2026-03-02 | [Daily-2026-03-02.md](Daily-2026-03-02.md) |
+| 2026-03-01 | [Daily-2026-03-01.md](Daily-2026-03-01.md) |
 | 2026-02-17 | [Daily-2026-02-17.md](Daily-2026-02-17.md) |
 | 2026-02-15 | [Daily-2026-02-15.md](Daily-2026-02-15.md) |
 
@@ -51,8 +52,8 @@
 | 2 | 腾讯会议-多人实时视频会议软件 |
 | 3 | 钉钉 |
 | 4 | 企业微信 |
-| 5 | 智联招聘-招聘找工作求职招人软件 |
-| 6 | 飞书 - 字节跳动旗下 AI 工作平台 |
+| 5 | 飞书 - 字节跳动旗下 AI 工作平台 |
+| 6 | 智联招聘-招聘找工作求职招人软件 |
 | 7 | 鱼泡直聘-找工作招聘求职招人软件 |
 | 8 | 前程无忧51Job-求职招聘找工作 |
 | 9 | 猎聘-专业招聘App |
@@ -62,11 +63,11 @@ Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| 临界｜OC二次元画师同伴都在这里 | 68 | - | new |
-| TwiNote - SNS style note | 74 | - | new |
-| 记事本 - 简单的备忘录、笔记本和小部件、記事本 | 83 | - | new |
-| 浏览器-安全上网iPhone版 | 89 | - | new |
-| 众流生意-经营管理系统 | 91 | - | new |
+| 临界｜OC二次元画师同伴都在这里 | 67 | - | new |
+| TwiNote - SNS style note | 69 | - | new |
+| EMobile10 | 81 | - | new |
+| 手机扫描王-实景测量物体距离&一键统计建材数据 | 87 | - | new |
+| 记事本 - 简单的备忘录、笔记本和小部件、記事本 | 95 | - | new |
 
 #### CN · top-paid
 
@@ -75,73 +76,73 @@ Top movers vs 2026-03-06:
 | 1 | 证件复印 |
 | 2 | 海关税则速查 - 2026海关税则查询海关编码查询进出口关税 |
 | 3 | Jump Desktop (RDP, VNC, Fluid) |
-| 4 | 一生人脉 |
-| 5 | 小法典 - 你的私人法律服务助理 |
-| 6 | PixPhoto-证件照,高清证件照制作 |
-| 7 | Calcility - Minimal Calculator |
-| 8 | 牛津少儿英语Let’s go 1 |
-| 9 | Remote Desktop - RDP |
-| 10 | vMEyeCloud |
+| 4 | 小法典 - 你的私人法律服务助理 |
+| 5 | SketchCut PRO |
+| 6 | Gamma Calculator Pro |
+| 7 | ASHRAE HVAC PT Chart |
+| 8 | 二维码工房Pro-二维码生成器二维码扫描扫码 |
+| 9 | vMEyeCloud |
+| 10 | 高考英语必备3500词 |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| SketchCut PRO | 14 | - | new |
-| Gamma Calculator Pro | 15 | - | new |
-| ASHRAE HVAC PT Chart | 16 | - | new |
-| FileBrowser Professional | 19 | - | new |
-| 海关税则税率查询大全 | 24 | - | new |
+| SketchCut PRO | 5 | - | new |
+| Gamma Calculator Pro | 6 | - | new |
+| ASHRAE HVAC PT Chart | 7 | - | new |
+| FileBrowser Professional | 13 | - | new |
+| 海关税则税率查询大全 | 18 | - | new |
 
 #### JP · top-free
 
 | Rank | App |
 | --- | --- |
-| 1 | 電子認証 マイナサイン |
-| 2 | 転職・バイトはIndeed（インディード） |
+| 1 | 転職・バイトはIndeed（インディード） |
+| 2 | 電子認証 マイナサイン |
 | 3 | Zoom Workplace |
-| 4 | 求人ボックス｜バイト・転職・パート・派遣・在宅のお仕事を検索 |
-| 5 | Adobe Acrobat Reader：PDFの編集と変換 |
+| 4 | マイナンバーカード本人認証アプリSHIKI |
+| 5 | 求人ボックス｜バイト・転職・パート・派遣・在宅のお仕事を検索 |
 | 6 | Microsoft Teams |
-| 7 | SmartHR（スマートエイチアール） |
-| 8 | e-NINSHO本人確認サービス |
-| 9 | マイナビ2027 就活、就職情報　新卒\|27年卒向け |
-| 10 | 転職エージェントならリクルートエージェント_転職サイトで転職 |
+| 7 | Adobe Acrobat Reader：PDFの編集と変換 |
+| 8 | SmartHR（スマートエイチアール） |
+| 9 | e-NINSHO本人確認サービス |
+| 10 | LINE公式アカウント |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| マイナンバーカード本人認証アプリSHIKI | 14 | - | new |
-| ミニミニ入居者アプリ | 61 | - | new |
-| マイナビ就職イベント出席管理 | 68 | - | new |
-| UKG Pro | 72 | - | new |
-| AIジョブサーチ-転職・バイト探しのAIアシスタント | 74 | - | new |
+| マイナンバーカード本人認証アプリSHIKI | 4 | - | new |
+| ミニミニ入居者アプリ | 50 | - | new |
+| AIジョブサーチ-転職・バイト探しのAIアシスタント | 79 | - | new |
+| 複数カウンター | 87 | - | new |
+| 表作成 - 表メモ・表作成ができるメモ帳 | 89 | - | new |
 
 #### JP · top-paid
 
 | Rank | App |
 | --- | --- |
 | 1 | 請求書 見積書 かんたん作成の新定番 SmartForm |
-| 2 | Jump Desktop (RDP, VNC, Fluid) |
-| 3 | ターボスキャンプロ |
-| 4 | Alon Dictaphone-音声レコーダー＆ボイスメモ |
-| 5 | 無線資格統合版 |
-| 6 | イヤホン時のみアラーム |
-| 7 | PCM録音 Pro |
-| 8 | シフト表 - 勤務シフト表を自動で作成 |
-| 9 | Tap Forms Organizer 5 Database |
-| 10 | 履歴書作成くん |
+| 2 | ターボスキャンプロ |
+| 3 | Jump Desktop (RDP, VNC, Fluid) |
+| 4 | Remote Desktop - RDP |
+| 5 | PCM録音 Pro |
+| 6 | Alon Dictaphone-音声レコーダー＆ボイスメモ |
+| 7 | シフト表 - 勤務シフト表を自動で作成 |
+| 8 | Tap Forms Organizer 5 Database |
+| 9 | イヤホン時のみアラーム |
+| 10 | FastEver 3 |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| 無線資格統合版 | 5 | - | new |
-| iRecorder: Background Recorder | 12 | - | new |
-| Block Ad Pro - しっかり広告ブロックアプリ | 19 | - | new |
-| FileBrowser Professional | 20 | - | new |
-| Projectionist | 96 | - | new |
+| Block Ad Pro - しっかり広告ブロックアプリ | 14 | - | new |
+| FileBrowser Professional | 15 | - | new |
+| i在庫管理 | 21 | - | new |
+| Projectionist | 95 | - | new |
+| PDFメーカー - 編集文書、文書に署名、PDFに注釈を付ける、画像を追加、PDFに変換 | 96 | - | new |
 
 #### US · top-free
 
@@ -149,24 +150,24 @@ Top movers vs 2026-03-06:
 | --- | --- |
 | 1 | Indeed Job Search |
 | 2 | Microsoft Teams |
-| 3 | DoorDash - Dasher |
-| 4 | LinkedIn: Network & Job Finder |
-| 5 | Zoom Workplace |
-| 6 | Uber - Driver: Drive & Deliver |
-| 7 | ADP Mobile Solutions |
-| 8 | WhatsApp Business |
-| 9 | FedEx Mobile |
+| 3 | LinkedIn: Network & Job Finder |
+| 4 | DoorDash - Dasher |
+| 5 | FedEx Mobile |
+| 6 | ADP Mobile Solutions |
+| 7 | Zoom Workplace |
+| 8 | Duo Mobile |
+| 9 | Uber - Driver: Drive & Deliver |
 | 10 | Adobe Acrobat Reader: Sign PDF |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| VPN - Super VPN Buck | 29 | - | new |
-| Planning Center Services | 34 | - | new |
-| Club Car Wash | 41 | - | new |
-| Cryptoguru: Trading Academy | 79 | - | new |
-| Whiteboard: just draw together | 86 | - | new |
+| VPN - Super VPN Buck | 24 | - | new |
+| Club Car Wash | 50 | - | new |
+| ParkNYC Powered by Flowbird | 61 | - | new |
+| Texas A&M Admissions Guidebook | 84 | - | new |
+| اسعار الذهب : بازاڕی زێڕ | 88 | - | new |
 
 #### US · top-paid
 
@@ -174,24 +175,24 @@ Top movers vs 2026-03-06:
 | --- | --- |
 | 1 | HotSchedules |
 | 2 | Jump Desktop (RDP, VNC, Fluid) |
-| 3 | TurboScan™ Pro: PDF scanner |
-| 4 | ecMobile |
+| 3 | ecMobile |
+| 4 | TurboScan™ Pro: PDF scanner |
 | 5 | Voice Recorder - Audio Record |
 | 6 | TapeACall Pro: Call Recorder |
 | 7 | ScanBizCards |
-| 8 | FileBrowser Professional |
-| 9 | JotNot Scanner App Pro |
-| 10 | FTPManager Pro |
+| 8 | FAX from iPhone & iPad App |
+| 9 | Contacts2XL |
+| 10 | FileBrowser Professional |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| Calc-12E RPN Financial | 20 | - | new |
-| Audio Memos | 22 | - | new |
-| VSD Viewer for Visio Drawings | 25 | - | new |
-| Fast Scanner - PDF Doc Scan | 27 | - | new |
-| QuickVoice2Text Email (PRO Recorder) | 28 | - | new |
+| Mud Engineer | 18 | - | new |
+| goWOLO | 23 | - | new |
+| Asphalt Calculator-Advanced | 27 | - | new |
+| Awesome Voice Recorder PRO AVR | 31 | - | new |
+| Date & Time Calculator(9 in 1) | 32 | - | new |
 
 ### GAMES
 
@@ -205,19 +206,19 @@ Top movers vs 2026-03-06:
 | 4 | 王者荣耀 |
 | 5 | 和平精英 |
 | 6 | 蛋仔派对 |
-| 7 | 无畏契约：源能行动 |
-| 8 | 时尚百货城 |
+| 7 | 时尚百货城 |
+| 8 | 无畏契约：源能行动 |
 | 9 | 开心消消乐 |
-| 10 | 我的世界：移动版 |
+| 10 | 心灵手巧:激光艺术 |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| 得亿羊羊-探索思考 | 78 | - | new |
-| 猛鬼宿舍 | 79 | - | new |
-| 钢琴块2 | 86 | - | new |
-| Phigros | 87 | - | new |
+| 得亿羊羊-探索思考 | 70 | - | new |
+| 猛鬼宿舍 | 76 | - | new |
+| Phigros | 85 | - | new |
+| 钢琴块2 | 87 | - | new |
 | 香肠派对 | 88 | - | new |
 
 #### CN · top-paid
@@ -228,47 +229,47 @@ Top movers vs 2026-03-06:
 | 2 | 泰拉瑞亚 |
 | 3 | 鬼谷八荒 |
 | 4 | 人类跌落梦境 |
-| 5 | 沙石镇时光 |
-| 6 | 王国保卫战5 |
-| 7 | 魔法工艺 |
-| 8 | 暖雪 |
-| 9 | 重生细胞 |
-| 10 | 霸刀传奇-文字挂机放置怀旧福利版 |
+| 5 | 王国保卫战5 |
+| 6 | 沙石镇时光 |
+| 7 | 暖雪 |
+| 8 | 避难所：生存 |
+| 9 | 霸刀传奇-文字挂机放置怀旧福利版 |
+| 10 | 魔法工艺 |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| 逃脱者：困境突围 | 78 | - | new |
-| 旋转音律 Rotaeno | 85 | - | new |
-| 魔卡棋旅 | 90 | - | new |
-| 神器行者：奥罗瑞恩传奇 | 91 | - | new |
-| 光明记忆：无限 | 94 | - | new |
+| 逃脱者：困境突围 | 60 | - | new |
+| 露西她所期望的一切 | 83 | - | new |
+| 旋转音律 Rotaeno | 84 | - | new |
+| 饥饿派画家2：迷失 | 86 | - | new |
+| 魔卡棋旅 | 92 | - | new |
 
 #### JP · top-free
 
 | Rank | App |
 | --- | --- |
 | 1 | Order Crazy: 飲み物ソート ソーダ 色とりパズル |
-| 2 | ブロックブラスト (Block Blast) |
-| 3 | ハートピアスローライフ |
-| 4 | Ragdoll Blade |
-| 5 | LINE：ディズニー ツムツム |
-| 6 | セルサバイバー - ディフェンスゲーム |
-| 7 | ブロスタ |
-| 8 | 東京リベンジャーズ UNLIMITED |
+| 2 | 東京リベンジャーズ UNLIMITED |
+| 3 | ブロックブラスト (Block Blast) |
+| 4 | Disney Solitaire ディズニー ソリティア |
+| 5 | ハートピアスローライフ |
+| 6 | ピクトレ 〜ぼくとわたしの電柱合戦〜 |
+| 7 | レインボーシックス モバイル |
+| 8 | ブロスタ |
 | 9 | コンビニ発展ものがたり |
-| 10 | Disney Solitaire ディズニー ソリティア |
+| 10 | セルサバイバー - ディフェンスゲーム |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| ピクトレ 〜ぼくとわたしの電柱合戦〜 | 44 | - | new |
-| [777Real]スマスロ 北斗の拳 転生の章2 | 49 | - | new |
-| マジックカード：同色点つなぎ | 57 | - | new |
-| SMiniz | 63 | - | new |
-| ラストZ：サバイバルシューティング | 69 | - | new |
+| ピクトレ 〜ぼくとわたしの電柱合戦〜 | 6 | - | new |
+| [777Real]スマスロ 北斗の拳 転生の章2 | 43 | - | new |
+| SMiniz | 49 | - | new |
+| ロイヤルマッチ（Royal Match) | 64 | - | new |
+| マジックカード：同色点つなぎ | 66 | - | new |
 
 #### JP · top-paid
 
@@ -278,22 +279,22 @@ Top movers vs 2026-03-06:
 | 2 | Minecraft: クラフト、建築、サバイバル |
 | 3 | スイカゲーム-Aladdin X |
 | 4 | 妖怪ウォッチ1 スマホ |
-| 5 | バックパック・バトル |
-| 6 | どうぶつの森 ポケットキャンプ コンプリート |
-| 7 | スマスロ 七つの魔剣が支配する |
+| 5 | スマスロ 七つの魔剣が支配する |
+| 6 | バックパック・バトル |
+| 7 | どうぶつの森 ポケットキャンプ コンプリート |
 | 8 | CloverPit |
-| 9 | パチスロ かぐや様は告らせたい |
-| 10 | L戦国乙女4 戦乱に閃く炯眼の軍師 |
+| 9 | L戦国乙女4 戦乱に閃く炯眼の軍師 |
+| 10 | パチスロ かぐや様は告らせたい |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| マブラヴ REMASTERED | 59 | - | new |
-| マブラヴ オルタネイティヴ REMASTERED | 63 | - | new |
-| Live Hard, Die Hard | 65 | - | new |
-| FINAL FANTASY VII | 66 | - | new |
-| サガ フロンティア リマスター | 72 | - | new |
+| マブラヴ オルタネイティヴ REMASTERED | 42 | - | new |
+| マブラヴ REMASTERED | 44 | - | new |
+| Live Hard, Die Hard | 49 | - | new |
+| パラノマサイト FILE23 本所七不思議 | 57 | - | new |
+| RPG エルピシアの魔剣少女 | 58 | - | new |
 
 #### US · top-free
 
@@ -301,47 +302,47 @@ Top movers vs 2026-03-06:
 | --- | --- |
 | 1 | Rainbow Six Mobile |
 | 2 | Block Blast！ |
-| 3 | Disney Solitaire |
+| 3 | Subway Surfers City |
 | 4 | Solitaire Associations Journey |
-| 5 | Subway Surfers City |
+| 5 | Disney Solitaire |
 | 6 | Roblox |
 | 7 | Vita Mahjong |
-| 8 | Game is Hard |
-| 9 | Magic Sort! |
-| 10 | Imposter Game - Party Edition |
+| 8 | Magic Sort! |
+| 9 | Game is Hard |
+| 10 | Brawl Stars |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| Bubble Bus: Parking Jam Puzzle | 50 | - | new |
-| Epic Plane Evolution | 55 | - | new |
-| Wavelength | 60 | - | new |
-| 2 Player Games : Offline Games | 65 | - | new |
-| Hoop Land | 76 | - | new |
+| Wavelength | 64 | - | new |
+| 2 Player Games : Offline Games | 67 | - | new |
+| Epic Plane Evolution | 68 | - | new |
+| Ball Guys : Stumble & Fall | 76 | - | new |
+| Solitaire Cash | 90 | - | new |
 
 #### US · top-paid
 
 | Rank | App |
 | --- | --- |
-| 1 | Minecraft: Dream it, Build it! |
-| 2 | Geometry Dash |
+| 1 | Geometry Dash |
+| 2 | Minecraft: Dream it, Build it! |
 | 3 | Heads Up! |
 | 4 | Plague Inc. |
 | 5 | Bloons TD 6 |
-| 6 | Poppy Playtime Chapter 4 |
+| 6 | Stardew Valley |
 | 7 | Balatro |
-| 8 | Stardew Valley |
+| 8 | Poppy Playtime Chapter 4 |
 | 9 | Red's First Flight |
-| 10 | Incredibox |
+| 10 | Poppy Playtime Chapter 1 |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| Dealer's Life Legend | 56 | - | new |
-| Reigns | 64 | - | new |
-| Taboo | 65 | - | new |
-| Farming Simulator 23 Mobile | 66 | - | new |
-| Clue: Classic Edition | 80 | - | new |
+| Dealer's Life Legend | 48 | - | new |
+| Dirt Trackin 3 | 58 | - | new |
+| Reigns | 61 | - | new |
+| Farming Simulator 23 Mobile | 81 | - | new |
+| Goblin Sushi | 83 | - | new |
 
