@@ -23,10 +23,10 @@ Top movers vs 2026-03-06:
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
 | VPN - Super VPN Buck | 26 | - | new |
-| Microsoft Defender: Security | 63 | - | new |
-| VIP Access for iPhone | 78 | - | new |
-| Webex Meetings | 92 | - | new |
-| Universal PDF | 94 | - | new |
+| VIP Access for iPhone | 61 | - | new |
+| PDFMaker : Scanner Converter | 73 | - | new |
+| Universal PDF | 84 | - | new |
+| Microsoft Defender: Security | 86 | - | new |
 
 ## top-paid
 
@@ -36,20 +36,20 @@ Top movers vs 2026-03-06:
 | 2 | ecMobile |
 | 3 | TurboScan™ Pro: PDF scanner |
 | 4 | Jump Desktop (RDP, VNC, Fluid) |
-| 5 | Voice Recorder - Audio Record |
-| 6 | Superpowers by SYPartners |
+| 5 | Superpowers by SYPartners |
+| 6 | Voice Recorder - Audio Record |
 | 7 | TapeACall Pro: Call Recorder |
 | 8 | ScanBizCards |
-| 9 | FileBrowser Professional |
-| 10 | FaxCover - Fax Cover Sheet |
+| 9 | WinFab - Sheet Metal Ductulator |
+| 10 | Daughters of the King Daily De |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| QuickVoice2Text Email (PRO Recorder) | 21 | - | new |
-| Audio Memos | 22 | - | new |
-| Aptora Mobile II | 23 | - | new |
-| Attendant Pro for Zoom | 25 | - | new |
-| Band Portal | 26 | - | new |
+| KoolerIce | 14 | - | new |
+| ClearScanner Pro: PDF Scanning | 20 | - | new |
+| Construction Cost Estimator | 22 | - | new |
+| Mud Engineer | 27 | - | new |
+| Network Ping | 29 | - | new |
 
