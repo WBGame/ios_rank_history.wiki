@@ -9,8 +9,8 @@
 | --- | --- |
 | 1 | Microsoft Teams |
 | 2 | Indeed Job Search |
-| 3 | ADP Mobile Solutions |
-| 4 | LinkedIn: Network & Job Finder |
+| 3 | LinkedIn: Network & Job Finder |
+| 4 | ADP Mobile Solutions |
 | 5 | Zoom Workplace |
 | 6 | DoorDash - Dasher |
 | 7 | Okta Verify |
@@ -22,11 +22,11 @@ Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| PDFMaker : Scanner Converter | 34 | - | new |
-| VPN - Super VPN Buck | 63 | - | new |
-| Universal PDF | 73 | - | new |
-| Borrow Money – Fast Loans App | 75 | - | new |
-| Club Car Wash | 82 | - | new |
+| PDFMaker : Scanner Converter | 42 | - | new |
+| Universal PDF | 53 | - | new |
+| Cryptoguru: Trading Academy | 71 | - | new |
+| Borrow Money – Fast Loans App | 72 | - | new |
+| VPN - Super VPN Buck | 78 | - | new |
 
 ## top-paid
 
@@ -37,19 +37,19 @@ Top movers vs 2026-03-06:
 | 3 | Jump Desktop (RDP, VNC, Fluid) |
 | 4 | TurboScan™ Pro: PDF scanner |
 | 5 | Voice Recorder - Audio Record |
-| 6 | Superpowers by SYPartners |
+| 6 | ScanBizCards |
 | 7 | TapeACall Pro: Call Recorder |
-| 8 | ScanBizCards |
-| 9 | FAX from iPhone & iPad App |
-| 10 | JotNot Scanner App Pro |
+| 8 | Superpowers by SYPartners |
+| 9 | Daughters of the King Daily De |
+| 10 | WinFab - Sheet Metal Ductulator |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| Oilcalcs | 25 | - | new |
+| Mud Engineer | 20 | - | new |
+| Oilcalcs | 22 | - | new |
+| Rebar Grid Calculator | 24 | - | new |
 | Simplefax - fax app | 26 | - | new |
-| Audio Memos | 31 | - | new |
-| KoolerIce | 32 | - | new |
-| Fast Scanner - PDF Doc Scan | 33 | - | new |
+| Metes and Bounds Basic | 32 | - | new |
 
