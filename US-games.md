@@ -7,26 +7,26 @@
 
 | Rank | App |
 | --- | --- |
-| 1 | Subway Surfers City |
-| 2 | Rainbow Six Mobile |
-| 3 | Disney Solitaire |
-| 4 | Solitaire Associations Journey |
-| 5 | Block Blast！ |
+| 1 | Rainbow Six Mobile |
+| 2 | Disney Solitaire |
+| 3 | Block Blast！ |
+| 4 | Magic Sort! |
+| 5 | Solitaire Associations Journey |
 | 6 | Vita Mahjong |
-| 7 | Magic Sort! |
-| 8 | Roblox |
-| 9 | Brawl Stars |
-| 10 | Arrows – Puzzle Escape |
+| 7 | Roblox |
+| 8 | Arrows – Puzzle Escape |
+| 9 | Kingshot |
+| 10 | NYT Crossplay: Play and Spell |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| Animals & Coins Adventure Game | 74 | - | new |
-| Solitaire Cash | 78 | - | new |
-| Hexa Away | 85 | - | new |
-| Dice Dreams™ | 87 | - | new |
-| Jackpot Heist Slot | 88 | - | new |
+| Hexa Away | 63 | - | new |
+| OneState RP: Role Play Online | 74 | - | new |
+| Animals & Coins Adventure Game | 75 | - | new |
+| Solitaire Cash | 76 | - | new |
+| Dice Dreams™ | 78 | - | new |
 
 ## top-paid
 
@@ -38,18 +38,18 @@ Top movers vs 2026-03-06:
 | 4 | Heads Up! |
 | 5 | Bloons TD 6 |
 | 6 | Balatro |
-| 7 | Red's First Flight |
-| 8 | Stardew Valley |
-| 9 | Reigns: The Witcher |
-| 10 | Papa's Freezeria To Go! |
+| 7 | Stardew Valley |
+| 8 | Red's First Flight |
+| 9 | CloverPit |
+| 10 | Incredibox |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| Goblin Sushi | 20 | - | new |
-| Dealer's Life Legend | 35 | - | new |
-| Dirt Trackin 3 | 57 | - | new |
-| Skyship Quest Story | 62 | - | new |
-| Farming Simulator 23 Mobile | 69 | - | new |
+| Goblin Sushi | 16 | - | new |
+| Dealer's Life Legend | 30 | - | new |
+| Adventure To Fate: Dungeons | 61 | - | new |
+| Unpacking | 67 | - | new |
+| Farming Simulator 23 Mobile | 73 | - | new |
 
