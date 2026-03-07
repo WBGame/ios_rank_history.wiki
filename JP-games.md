@@ -10,46 +10,46 @@
 | 1 | 東京リベンジャーズ UNLIMITED |
 | 2 | Order Crazy: 飲み物ソート ソーダ 色とりパズル |
 | 3 | Disney Solitaire ディズニー ソリティア |
-| 4 | ブロックブラスト (Block Blast) |
-| 5 | レインボーシックス モバイル |
-| 6 | ハートピアスローライフ |
+| 4 | 森びより - のんびり田舎暮らし |
+| 5 | 【推しの子】Puzzle Star |
+| 6 | レインボーシックス モバイル |
 | 7 | HUNTER×HUNTER NEN×SURVIVOR |
-| 8 | 【推しの子】Puzzle Star |
-| 9 | ブロスタ |
+| 8 | ブロックブラスト (Block Blast) |
+| 9 | ハートピアスローライフ |
 | 10 | ソリティア - ワードゲーム |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| 森びより - のんびり田舎暮らし | 15 | - | new |
-| SMiniz | 34 | - | new |
-| [777Real]スマスロ 北斗の拳 転生の章2 | 45 | - | new |
-| ロイヤルマッチ（Royal Match) | 62 | - | new |
-| 大家さんとの恋愛契約 | 68 | - | new |
+| 森びより - のんびり田舎暮らし | 4 | - | new |
+| SMiniz | 18 | - | new |
+| パズル＆カオス | 46 | - | new |
+| [777Real]スマスロ 北斗の拳 転生の章2 | 55 | - | new |
+| プロサッカークラブをつくろう！ | 57 | - | new |
 
 ## top-paid
 
 | Rank | App |
 | --- | --- |
 | 1 | Minecraft: クラフト、建築、サバイバル |
-| 2 | スイカゲーム-Aladdin X |
-| 3 | 妖怪ウォッチ1 スマホ |
-| 4 | スマスロ 七つの魔剣が支配する |
+| 2 | スマスロ 七つの魔剣が支配する |
+| 3 | スイカゲーム-Aladdin X |
+| 4 | 妖怪ウォッチ1 スマホ |
 | 5 | バックパック・バトル |
 | 6 | どうぶつの森 ポケットキャンプ コンプリート |
-| 7 | CloverPit |
+| 7 | Golfing Over It |
 | 8 | パチスロ かぐや様は告らせたい |
-| 9 | L戦国乙女4 戦乱に閃く炯眼の軍師 |
-| 10 | スマスロ ゴッドイーターリザレクション |
+| 9 | CloverPit |
+| 10 | L戦国乙女4 戦乱に閃く炯眼の軍師 |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| マブラヴ REMASTERED | 34 | - | new |
-| マブラヴ オルタネイティヴ REMASTERED | 35 | - | new |
-| Live Hard, Die Hard | 48 | - | new |
-| パラノマサイト FILE23 本所七不思議 | 57 | - | new |
-| RPG エルピシアの魔剣少女 | 59 | - | new |
+| パラノマサイト FILE23 本所七不思議 | 46 | - | new |
+| Live Hard, Die Hard | 50 | - | new |
+| L麻雀物語 | 66 | - | new |
+| Five Nights at Freddy's | 69 | - | new |
+| RPG アスディバインカムラ | 70 | - | new |
 

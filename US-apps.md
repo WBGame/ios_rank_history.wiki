@@ -9,24 +9,24 @@
 | --- | --- |
 | 1 | Microsoft Teams |
 | 2 | Indeed Job Search |
-| 3 | ADP Mobile Solutions |
-| 4 | LinkedIn: Network & Job Finder |
+| 3 | LinkedIn: Network & Job Finder |
+| 4 | ADP Mobile Solutions |
 | 5 | Zoom Workplace |
-| 6 | FedEx Mobile |
-| 7 | DoorDash - Dasher |
-| 8 | Duo Mobile |
-| 9 | Okta Verify |
-| 10 | Adobe Acrobat Reader: Sign PDF |
+| 6 | DoorDash - Dasher |
+| 7 | FedEx Mobile |
+| 8 | Okta Verify |
+| 9 | Adobe Acrobat Reader: Sign PDF |
+| 10 | UKG Pro |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| VPN - Super VPN Buck | 23 | - | new |
-| Club Car Wash | 72 | - | new |
-| Cryptoguru: Trading Academy | 91 | - | new |
-| VIP Access for iPhone | 92 | - | new |
-| GoDaddy: Websites & Marketing | 95 | - | new |
+| VPN - Super VPN Buck | 32 | - | new |
+| Cryptoguru: Trading Academy | 80 | - | new |
+| Club Car Wash | 87 | - | new |
+| VIP Access for iPhone | 91 | - | new |
+| Microsoft Defender: Security | 93 | - | new |
 
 ## top-paid
 
@@ -39,17 +39,17 @@ Top movers vs 2026-03-06:
 | 5 | Voice Recorder - Audio Record |
 | 6 | TapeACall Pro: Call Recorder |
 | 7 | ScanBizCards |
-| 8 | Cold Call X |
-| 9 | FAX from iPhone & iPad App |
-| 10 | Profit Story |
+| 8 | Superpowers by SYPartners |
+| 9 | Cold Call X |
+| 10 | FAX from iPhone & iPad App |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| OpenDocument Reader Pro | 23 | - | new |
-| PDF Reader Pro - Sign,Edit PDF | 26 | - | new |
-| Audio Memos | 27 | - | new |
-| Simplefax - fax app | 29 | - | new |
-| goWOLO | 31 | - | new |
+| OpenDocument Reader Pro | 22 | - | new |
+| Fast Scanner - PDF Doc Scan | 23 | - | new |
+| Band Portal | 27 | - | new |
+| ProApp-PMP_Premium | 31 | - | new |
+| business card scanner-sam pro | 35 | - | new |
 

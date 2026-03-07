@@ -7,49 +7,49 @@
 
 | Rank | App |
 | --- | --- |
-| 1 | Rainbow Six Mobile |
-| 2 | Subway Surfers City |
+| 1 | Subway Surfers City |
+| 2 | Rainbow Six Mobile |
 | 3 | Disney Solitaire |
-| 4 | Block Blast！ |
-| 5 | Solitaire Associations Journey |
+| 4 | Solitaire Associations Journey |
+| 5 | Block Blast！ |
 | 6 | Vita Mahjong |
 | 7 | Magic Sort! |
 | 8 | Roblox |
 | 9 | Brawl Stars |
-| 10 | Kingshot |
+| 10 | Arrows – Puzzle Escape |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| Solitaire Cash | 75 | - | new |
-| Bubble Bus: Parking Jam Puzzle | 77 | - | new |
-| Animals & Coins Adventure Game | 84 | - | new |
-| Wavelength | 89 | - | new |
-| Hexa Sort | 91 | - | new |
+| Animals & Coins Adventure Game | 74 | - | new |
+| Solitaire Cash | 78 | - | new |
+| Hexa Away | 85 | - | new |
+| Dice Dreams™ | 87 | - | new |
+| Jackpot Heist Slot | 88 | - | new |
 
 ## top-paid
 
 | Rank | App |
 | --- | --- |
-| 1 | Geometry Dash |
-| 2 | Minecraft: Dream it, Build it! |
+| 1 | Minecraft: Dream it, Build it! |
+| 2 | Geometry Dash |
 | 3 | Plague Inc. |
 | 4 | Heads Up! |
-| 5 | Red's First Flight |
-| 6 | Bloons TD 6 |
-| 7 | Balatro |
+| 5 | Bloons TD 6 |
+| 6 | Balatro |
+| 7 | Red's First Flight |
 | 8 | Stardew Valley |
-| 9 | Poppy Playtime Chapter 4 |
+| 9 | Reigns: The Witcher |
 | 10 | Papa's Freezeria To Go! |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| Dealer's Life Legend | 38 | - | new |
-| Goblin Sushi | 46 | - | new |
-| Dirt Trackin 3 | 58 | - | new |
-| Reigns | 60 | - | new |
-| Skyship Quest Story | 68 | - | new |
+| Goblin Sushi | 20 | - | new |
+| Dealer's Life Legend | 35 | - | new |
+| Dirt Trackin 3 | 57 | - | new |
+| Skyship Quest Story | 62 | - | new |
+| Farming Simulator 23 Mobile | 69 | - | new |
 
