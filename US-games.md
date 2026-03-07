@@ -7,14 +7,14 @@
 
 | Rank | App |
 | --- | --- |
-| 1 | Rainbow Six Mobile |
-| 2 | Disney Solitaire |
-| 3 | Block Blast！ |
-| 4 | Vita Mahjong |
-| 5 | Magic Sort! |
-| 6 | Solitaire Associations Journey |
-| 7 | Roblox |
-| 8 | Arrows – Puzzle Escape |
+| 1 | Block Blast！ |
+| 2 | Vita Mahjong |
+| 3 | Disney Solitaire |
+| 4 | Roblox |
+| 5 | Solitaire Associations Journey |
+| 6 | Magic Sort! |
+| 7 | Arrows – Puzzle Escape |
+| 8 | Imposter Game - Party Edition |
 | 9 | Township |
 | 10 | Kingshot |
 
@@ -22,11 +22,11 @@ Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| Hexa Away | 38 | - | new |
-| Dice Dreams™ | 65 | - | new |
-| Solitaire Cash | 66 | - | new |
-| Epic Plane Evolution | 69 | - | new |
-| Wavelength | 71 | - | new |
+| Hexa Away | 39 | - | new |
+| Epic Plane Evolution | 42 | - | new |
+| Wavelength | 48 | - | new |
+| 2 Player Games : Offline Games | 67 | - | new |
+| Solitaire Cash | 72 | - | new |
 
 ## top-paid
 
@@ -39,17 +39,17 @@ Top movers vs 2026-03-06:
 | 5 | Bloons TD 6 |
 | 6 | Balatro |
 | 7 | Stardew Valley |
-| 8 | Papa's Freezeria To Go! |
-| 9 | Goblin Sushi |
+| 8 | Poppy Playtime Chapter 4 |
+| 9 | Papa's Freezeria To Go! |
 | 10 | Red's First Flight |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| Goblin Sushi | 9 | - | new |
-| Adventure To Fate: Dungeons | 31 | - | new |
-| Dealer's Life Legend | 37 | - | new |
-| Unpacking | 61 | - | new |
-| Matchmaker Makeover | 66 | - | new |
+| Goblin Sushi | 11 | - | new |
+| Adventure To Fate: Dungeons | 38 | - | new |
+| Dealer's Life Legend | 46 | - | new |
+| Farming Simulator 23 Mobile | 61 | - | new |
+| Matchmaker Makeover | 64 | - | new |
 

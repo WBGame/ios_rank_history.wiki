@@ -13,20 +13,20 @@
 | 4 | 企业微信 |
 | 5 | 智联招聘-招聘找工作求职招人软件 |
 | 6 | 鱼泡直聘-找工作招聘求职招人软件 |
-| 7 | 前程无忧51Job-求职招聘找工作 |
-| 8 | 飞书 - 字节跳动旗下 AI 工作平台 |
-| 9 | 猎聘-专业招聘App |
-| 10 | 藏宝阁 |
+| 7 | 藏宝阁 |
+| 8 | 前程无忧51Job-求职招聘找工作 |
+| 9 | 飞书 - 字节跳动旗下 AI 工作平台 |
+| 10 | 猎聘-专业招聘App |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| 临界｜OC二次元画师同伴都在这里 | 37 | - | new |
-| 五粮液防伪 | 53 | - | new |
-| 伯乐招标 | 59 | - | new |
-| Cisco Secure Client | 66 | - | new |
-| 酷熊加速 - 独享静态IP动态代理与网络加速 | 70 | - | new |
+| 临界｜OC二次元画师同伴都在这里 | 31 | - | new |
+| 五粮液防伪 | 44 | - | new |
+| 手机扫描王-实景测量物体距离&一键统计建材数据 | 53 | - | new |
+| 酷熊加速 - 独享静态IP动态代理与网络加速 | 61 | - | new |
+| Cisco Secure Client | 64 | - | new |
 
 ## top-paid
 
@@ -34,22 +34,22 @@ Top movers vs 2026-03-06:
 | --- | --- |
 | 1 | 海关税则速查 - 2026海关税则查询海关编码查询进出口关税 |
 | 2 | PixPhoto-证件照,高清证件照制作 |
-| 3 | 证件复印 |
-| 4 | FTP On The Go PRO |
-| 5 | 海关税则查询 |
-| 6 | Calcility - Minimal Calculator |
-| 7 | 中考英语必备1600词 |
-| 8 | FileBrowser Professional |
-| 9 | 高中语文必修下册人教部编版 |
-| 10 | 司有限 |
+| 3 | 一生人脉 |
+| 4 | 证件复印 |
+| 5 | 簽名 + |
+| 6 | Jump Desktop (RDP, VNC, Fluid) |
+| 7 | 新概念英语青少版入门级AB -经典品牌教材 |
+| 8 | 小法典 - 你的私人法律服务助理 |
+| 9 | PDF Reader Pro-注释,签名,编辑,转换,OCR |
+| 10 | 牛津少儿英语Let’s go 2 |
 
 Top movers vs 2026-03-06:
 
 | App | Current | Previous | Delta |
 | --- | --- | --- | --- |
-| FTP On The Go PRO | 4 | - | new |
-| FileBrowser Professional | 8 | - | new |
-| 高中语文必修下册人教部编版 | 9 | - | new |
-| 司有限 | 10 | - | new |
-| Macro365 - 全球经济数据与GDP追踪 | 22 | - | new |
+| Macro365 - 全球经济数据与GDP追踪 | 11 | - | new |
+| 世界各国数据速查 | 20 | - | new |
+| WinFab - Sheet Metal Ductulator | 23 | - | new |
+| 小学英语二年级上下册 -新起点人教版 | 40 | - | new |
+| 税则查询 | 49 | - | new |
 
